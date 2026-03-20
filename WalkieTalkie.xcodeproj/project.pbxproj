@@ -1,0 +1,478 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0286B7849F9EE8E96425C72D /* SpeechRecognizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57C37A66F775C4F611D554A /* SpeechRecognizerService.swift */; };
+		14EC74E7DD2AC966D0CAE089 /* RecorderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E17784EF96560044DFC179E5 /* RecorderViewModel.swift */; };
+		4B636D436E1D5817E359EF71 /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 55598BBAB0931FE7468701F2 /* Speech.framework */; };
+		607C4F9434FC44C9D7473795 /* DiscordWebhookClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A949405D1AFD654F018B409C /* DiscordWebhookClient.swift */; };
+		77E98811FEC1B21CA535A3A3 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EE9D96904AF093AD5702DA7 /* AVFoundation.framework */; };
+		A0FD22BF509271FEB21960FC /* RecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A192F52BCFCE89B203631D83 /* RecorderView.swift */; };
+		A1F8EC134451612293AC5EE5 /* TuistBundle+WalkieTalkie.swift in Sources */ = {isa = PBXBuildFile; fileRef = E183C762D207AF72885FBDCE /* TuistBundle+WalkieTalkie.swift */; };
+		AC9640BE6E7CE1870506481C /* TuistAssets+WalkieTalkie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35717189599E5A45986A1B2F /* TuistAssets+WalkieTalkie.swift */; };
+		B4383003F0FBE1C4E6550899 /* WalkieTalkieApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DC64FC8F49C0C36B5CD792 /* WalkieTalkieApp.swift */; };
+		C2FFB63B4DA496663E85114B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 355054D22055725F34255F29 /* Assets.xcassets */; };
+		CF1706D40D37E37412C5437B /* WebhookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 805C64AD51E6364C26EC8C03 /* WebhookView.swift */; };
+		EFB8A5BF05AB739FB26A874A /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28CF29D2B1F5FABA26F70D19 /* MainTabView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		21928ADA24D8D7F57D162164 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		28CF29D2B1F5FABA26F70D19 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		355054D22055725F34255F29 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		35717189599E5A45986A1B2F /* TuistAssets+WalkieTalkie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistAssets+WalkieTalkie.swift"; sourceTree = "<group>"; };
+		3EE9D96904AF093AD5702DA7 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework; sourceTree = DEVELOPER_DIR; };
+		458AC8073BC7E87C43F73920 /* WalkieTalkie.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WalkieTalkie.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DB4748A5032C5A54CA3CEC2 /* WalkieTalkie-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "WalkieTalkie-Info.plist"; sourceTree = "<group>"; };
+		55598BBAB0931FE7468701F2 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework; sourceTree = DEVELOPER_DIR; };
+		805C64AD51E6364C26EC8C03 /* WebhookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebhookView.swift; sourceTree = "<group>"; };
+		A192F52BCFCE89B203631D83 /* RecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderView.swift; sourceTree = "<group>"; };
+		A57C37A66F775C4F611D554A /* SpeechRecognizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognizerService.swift; sourceTree = "<group>"; };
+		A949405D1AFD654F018B409C /* DiscordWebhookClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscordWebhookClient.swift; sourceTree = "<group>"; };
+		E17784EF96560044DFC179E5 /* RecorderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderViewModel.swift; sourceTree = "<group>"; };
+		E183C762D207AF72885FBDCE /* TuistBundle+WalkieTalkie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+WalkieTalkie.swift"; sourceTree = "<group>"; };
+		E7DC64FC8F49C0C36B5CD792 /* WalkieTalkieApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkieTalkieApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		61FADD0618313D2FE0CACD70 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77E98811FEC1B21CA535A3A3 /* AVFoundation.framework in Frameworks */,
+				4B636D436E1D5817E359EF71 /* Speech.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11446427E3B338A855356FAD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				458AC8073BC7E87C43F73920 /* WalkieTalkie.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1BBCE87528996BB7C6942F3A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A949405D1AFD654F018B409C /* DiscordWebhookClient.swift */,
+				A57C37A66F775C4F611D554A /* SpeechRecognizerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		23104D5375FE159A111B2465 /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				7536F999D3D7409EE0C8A00F /* Derived */,
+				E40C1B82CB79986238F050A7 /* WalkieTalkie */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		31F6689F1ED9689E02BE82AF = {
+			isa = PBXGroup;
+			children = (
+				11446427E3B338A855356FAD /* Products */,
+				23104D5375FE159A111B2465 /* Project */,
+				CA693DA4D68386E5C24ED6BA /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		5232A1E577E221A300E1A113 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8D5ABA951FA72928E6A9D5B9 /* App */,
+				A77508572A99DEF034B59C82 /* Features */,
+				1BBCE87528996BB7C6942F3A /* Services */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		6363FF168043EBAE8E4FB4EA /* Webhook */ = {
+			isa = PBXGroup;
+			children = (
+				805C64AD51E6364C26EC8C03 /* WebhookView.swift */,
+			);
+			path = Webhook;
+			sourceTree = "<group>";
+		};
+		7536F999D3D7409EE0C8A00F /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				8EDAE0D15FB8A6121757BD66 /* InfoPlists */,
+				CB91EE5CF7D956AEEE28894A /* Sources */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		8D5ABA951FA72928E6A9D5B9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E7DC64FC8F49C0C36B5CD792 /* WalkieTalkieApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8EDAE0D15FB8A6121757BD66 /* InfoPlists */ = {
+			isa = PBXGroup;
+			children = (
+				4DB4748A5032C5A54CA3CEC2 /* WalkieTalkie-Info.plist */,
+			);
+			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		A77508572A99DEF034B59C82 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				E7FCAE50C012EECB7C99AD94 /* Recorder */,
+				6363FF168043EBAE8E4FB4EA /* Webhook */,
+				28CF29D2B1F5FABA26F70D19 /* MainTabView.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		CA693DA4D68386E5C24ED6BA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3EE9D96904AF093AD5702DA7 /* AVFoundation.framework */,
+				55598BBAB0931FE7468701F2 /* Speech.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CB91EE5CF7D956AEEE28894A /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				35717189599E5A45986A1B2F /* TuistAssets+WalkieTalkie.swift */,
+				E183C762D207AF72885FBDCE /* TuistBundle+WalkieTalkie.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		E1CE974723B285EBFE10A562 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				355054D22055725F34255F29 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E40C1B82CB79986238F050A7 /* WalkieTalkie */ = {
+			isa = PBXGroup;
+			children = (
+				E1CE974723B285EBFE10A562 /* Resources */,
+				5232A1E577E221A300E1A113 /* Sources */,
+			);
+			path = WalkieTalkie;
+			sourceTree = "<group>";
+		};
+		E7FCAE50C012EECB7C99AD94 /* Recorder */ = {
+			isa = PBXGroup;
+			children = (
+				A192F52BCFCE89B203631D83 /* RecorderView.swift */,
+				E17784EF96560044DFC179E5 /* RecorderViewModel.swift */,
+			);
+			path = Recorder;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8485C165DB930684087755A9 /* WalkieTalkie */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FEB3D40BA813ED70B91D72B6 /* Build configuration list for PBXNativeTarget "WalkieTalkie" */;
+			buildPhases = (
+				FACA2C56D75B30E739AFF4CE /* Sources */,
+				78EC04CD54C49D056FD656D1 /* Resources */,
+				61FADD0618313D2FE0CACD70 /* Frameworks */,
+				21928ADA24D8D7F57D162164 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WalkieTalkie;
+			packageProductDependencies = (
+			);
+			productName = WalkieTalkie;
+			productReference = 458AC8073BC7E87C43F73920 /* WalkieTalkie.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4273CD2A2BB9A47B32F8515A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+			};
+			buildConfigurationList = 7F87489C4311EFE6A3E60587 /* Build configuration list for PBXProject "WalkieTalkie" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 31F6689F1ED9689E02BE82AF;
+			productRefGroup = 11446427E3B338A855356FAD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8485C165DB930684087755A9 /* WalkieTalkie */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		78EC04CD54C49D056FD656D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2FFB63B4DA496663E85114B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FACA2C56D75B30E739AFF4CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC9640BE6E7CE1870506481C /* TuistAssets+WalkieTalkie.swift in Sources */,
+				A1F8EC134451612293AC5EE5 /* TuistBundle+WalkieTalkie.swift in Sources */,
+				B4383003F0FBE1C4E6550899 /* WalkieTalkieApp.swift in Sources */,
+				EFB8A5BF05AB739FB26A874A /* MainTabView.swift in Sources */,
+				A0FD22BF509271FEB21960FC /* RecorderView.swift in Sources */,
+				14EC74E7DD2AC966D0CAE089 /* RecorderViewModel.swift in Sources */,
+				CF1706D40D37E37412C5437B /* WebhookView.swift in Sources */,
+				607C4F9434FC44C9D7473795 /* DiscordWebhookClient.swift in Sources */,
+				0286B7849F9EE8E96425C72D /* SpeechRecognizerService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3BCA7584C4328AC052A9B6FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		6EBE37487B1F25E1FC21103F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = ATN2E663M2;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/WalkieTalkie-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.devinramsammy.walkietalkie;
+				PRODUCT_NAME = WalkieTalkie;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC76C1E0D29A6572068E20E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF62F2CA4692B1D36CE9BAC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = ATN2E663M2;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/WalkieTalkie-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.devinramsammy.walkietalkie;
+				PRODUCT_NAME = WalkieTalkie;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7F87489C4311EFE6A3E60587 /* Build configuration list for PBXProject "WalkieTalkie" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BCA7584C4328AC052A9B6FA /* Debug */,
+				BC76C1E0D29A6572068E20E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FEB3D40BA813ED70B91D72B6 /* Build configuration list for PBXNativeTarget "WalkieTalkie" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6EBE37487B1F25E1FC21103F /* Debug */,
+				FF62F2CA4692B1D36CE9BAC4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4273CD2A2BB9A47B32F8515A /* Project object */;
+}
